@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Asistente Viajes PE</string>
+    <string name="accessibility_service_name">Asistente Viajes PE</string>
+    <string name="accessibility_service_description">Servicio de accesibilidad del Asistente Viajes PE.</string>
+</resources>
